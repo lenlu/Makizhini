@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Makizhini Mobiles | Quality Sales &amp; Service</title>
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "on-primary-fixed": "#001946",
+                        "on-primary-fixed-variant": "#244487",
+                        "on-tertiary-container": "#72d561",
+                        "primary-container": "#2c4b8e",
+                        "surface": "#f9f9ff",
+                        "on-surface-variant": "#444650",
+                        "surface-variant": "#d8e3fb",
+                        "on-secondary-fixed-variant": "#444749",
+                        "on-tertiary-fixed-variant": "#005302",
+                        "inverse-on-surface": "#ecf1ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "tertiary": "#004101",
+                        "inverse-surface": "#263143",
+                        "on-primary-container": "#a5beff",
+                        "on-secondary-container": "#626567",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary-fixed": "#002200",
+                        "secondary": "#5c5f61",
+                        "on-surface": "#111c2d",
+                        "surface-container-high": "#dee8ff",
+                        "primary": "#0e3376",
+                        "tertiary-fixed-dim": "#7add68",
+                        "tertiary-container": "#005b02",
+                        "secondary-container": "#e0e3e5",
+                        "surface-container-low": "#f0f3ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#111c2d",
+                        "on-primary": "#ffffff",
+                        "outline": "#747782",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-lowest": "#ffffff",
+                        "outline-variant": "#c4c6d2",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "surface-container": "#e7eeff",
+                        "primary-fixed": "#dae2ff",
+                        "error-container": "#ffdad6",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed": "#191c1e",
+                        "secondary-fixed": "#e0e3e5",
+                        "tertiary-fixed": "#95fa81",
+                        "surface-tint": "#3e5ca0",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "0.5rem",
+                        "stack-md": "1rem",
+                        "gutter": "0.75rem",
+                        "margin-mobile": "1rem",
+                        "stack-lg": "2rem"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-tech": ["JetBrains Mono"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Hanken Grotesk', sans-serif;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background min-h-screen">
+    <!-- TopAppBar -->
+    <header
+        class="flex justify-between items-center w-full px-margin-mobile h-16 sticky top-0 z-50 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="smartphone">smartphone</span>
+            <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Makizhini Mobiles</a>
+        </div>
+        <div class="flex items-center gap-2">
+            <button id="theme-toggle"
+                class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full"
+                data-icon="light_mode">light_mode</button>
+            <button id="search-btn"
+                class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full"
+                data-icon="search">search</button>
+            <button id="cart-btn"
+                class="relative material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full">
+                shopping_cart
+                <span id="cart-badge" class="absolute top-1 right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full hidden font-bold">0</span>
+            </button>
+        </div>
+    </header>
+    <main class="pb-24">
+        <!-- Hero Section -->
+        <section
+            class="relative w-full overflow-hidden bg-primary px-margin-mobile py-12 md:py-20 flex flex-col items-center justify-center text-center">
+            <div class="absolute inset-0 opacity-10 pointer-events-none">
+
+            </div>
+            <div class="relative z-10 max-w-2xl">
+                <span
+                    class="font-label-tech text-label-tech bg-primary-container text-on-primary-container px-3 py-1 rounded-full mb-4 inline-block">PREMIUM
+                    SERVICE CENTER</span>
+                <h2 class="font-headline-lg text-headline-lg text-on-primary mb-6">Quality Mobile Sales &amp; Service
+                </h2>
+                <p class="font-body-lg text-body-lg text-on-primary/80 mb-8">Professional repairs and high-end
+                    accessories for all your mobile needs. We restore your tech to perfection.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a class="bg-surface text-primary font-bold px-8 py-4 rounded-full flex items-center justify-center gap-2 hover:scale-105 transition-transform"
+                        href="tel:9962110723">
+                        <span class="material-symbols-outlined" data-icon="call">call</span>
+                        Call Now
+                    </a>
+                    <a class="border border-on-primary text-on-primary font-bold px-8 py-4 rounded-full hover:bg-on-primary/10 transition-colors"
+                        href="#services">
+                        View Services
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!-- Quick Links Bento Grid -->
+        <section class="px-margin-mobile py-stack-lg -mt-8 relative z-20">
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                <div onclick="window.location.href='Mobile Accessories Store.html'"
+                    class="col-span-2 md:col-span-1 bg-surface-container-lowest dark:bg-surface-container-high p-6 rounded-xl shadow-sm border border-outline-variant dark:border-outline hover:border-primary transition-colors cursor-pointer group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center mb-4 text-on-primary-container group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary mb-2">Sales</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim">Explore our latest collection of
+                        premium smartphones.</p>
+                </div>
+                <div onclick="window.location.href='Mobile Accessories Store.html'"
+                    class="bg-surface-container-lowest dark:bg-surface-container-high p-6 rounded-xl shadow-sm border border-outline-variant dark:border-outline hover:border-primary transition-colors cursor-pointer group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-surface-variant flex items-center justify-center mb-4 text-primary group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined" data-icon="headset_mic">headset_mic</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary mb-2">Accessories</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim">Quality cases, chargers, and
+                        headphones.</p>
+                </div>
+                <div onclick="window.location.href='Our Services.html'"
+                    class="bg-surface-container-lowest dark:bg-surface-container-high p-6 rounded-xl shadow-sm border border-outline-variant dark:border-outline hover:border-primary transition-colors cursor-pointer group">
+                    <div
+                        class="w-12 h-12 rounded-full bg-tertiary-fixed flex items-center justify-center mb-4 text-tertiary group-hover:scale-110 transition-transform">
+                        <span class="material-symbols-outlined" data-icon="build">build</span>
+                    </div>
+                    <h3 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary mb-2">Services</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim">Display repair, battery change, and
+                        more.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Trust Highlight -->
+        <section class="px-margin-mobile py-stack-md">
+            <div
+                class="bg-surface-container-high rounded-xl p-8 flex flex-col md:flex-row items-center justify-between gap-6 overflow-hidden relative">
+                <div class="relative z-10">
+                    <h3 class="font-headline-md text-headline-md text-primary mb-2">Trusted by over 1000+ customers in
+                        Chennai</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Our commitment to quality and
+                        transparency makes us the first choice for device care.</p>
+                </div>
+                <div class="flex -space-x-4 relative z-10">
+                    <img class="w-12 h-12 rounded-full border-2 border-surface object-cover"
+                        data-alt="A smiling professional technician in a clean, modern workshop fixing a smartphone, focusing on detail, with soft corporate blue lighting."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBZiDuCEEwBR6cofFzsVZA8gCe8KP5xTh-brX5cV4EU7zEhUvv88LP4LKaIp4xzZX4xNGKoCLQh98fXkk9yG3SfVEOr07MX59jtU-kITm0B5hB1BBV7H3WlOUX4q2PMbMQpp79xXdyWDgSMxInGmrsPMazQGYlTwMdWZc-HnUKu1ITSc9Lvj7XqNJMQY7ikD4PbaKNi8GoWctx4F7mgxhEsjDaMTEf0C6xx3x-Ju6BrvMTx1IaxzeOv" />
+                    <img class="w-12 h-12 rounded-full border-2 border-surface object-cover"
+                        data-alt="A close-up of a high-end smartphone display showing vibrant colors, placed on a pristine white surface with soft blue ambient shadows."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHxkWiFV-KZJD89VdpEAaen_avzWixsWfWU2UKJ6aepoEuK_lpNABCLVdFRPrWm7ljbyeXZVFMefOpbFGlAIDnjhIg88OgMgXlPagjAgf-Ihv-EhQoYqukQ2DT5MOSlsyaWp5BNMz_iRPEigd5VQ3xeFKhTzLKpfG2j2LDzIOtT0hLjIvcDnPC0FqwUNMhymvYjG0hgTI970iD-qNLORfcrBlVQ9WZUlevVQPS_96vHaVp6xDmWLke" />
+                    <img class="w-12 h-12 rounded-full border-2 border-surface object-cover"
+                        data-alt="A modern storefront of a tech shop with glass windows, displaying premium mobile accessories in a clean, high-contrast interior."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSHhk350JyyRoZRLP8YF9Or4QCh84jLJaZcyD14ij1lp7Y-8sBf1cAK0dTJqZZdpsvPB-Qx-NwHS5SPv-9t90x1zXW8oOaCBaeEiHWCfxFW7O6Jq02oSOtm_ZcqZkAUb8-jjRkSA4F6K1tejRGtj6rLnAlUmZGUeR4OgnFR9UJWTVt27kis9Rxbav89VLVCfOs4kC08Q3YAHkR0ypzRf7AxyjyMyA2rBDP43yXfIsypx6YdCL9on9R" />
+                    <div
+                        class="w-12 h-12 rounded-full border-2 border-surface bg-primary text-on-primary flex items-center justify-center text-[10px] font-bold">
+                        1k+</div>
+                </div>
+                <div class="absolute right-0 bottom-0 opacity-10 pointer-events-none">
+                    <span class="material-symbols-outlined text-[120px]" data-icon="verified">verified</span>
+                </div>
+            </div>
+        </section>
+        <!-- Featured Products -->
+        <section class="px-margin-mobile py-stack-lg">
+            <div class="flex justify-between items-end mb-6">
+                <div>
+                    <h3 class="font-headline-md text-headline-md text-primary dark:text-inverse-primary">Latest Accessories</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim">Enhance your mobile experience with
+                        genuine gear.</p>
+                </div>
+                <a class="font-label-tech text-label-tech text-primary dark:text-inverse-primary uppercase font-bold flex items-center gap-1 hover:underline"
+                    href="Mobile Accessories Store.html">
+                    View All <span class="material-symbols-outlined !text-sm"
+                        data-icon="arrow_forward">arrow_forward</span>
+                </a>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Product Card 1 (iPhone MagSafe Case - p1) -->
+                <div
+                    class="bg-surface-container-lowest dark:bg-surface-container-high rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group border border-outline-variant dark:border-outline">
+                    <div class="h-48 overflow-hidden relative cursor-pointer" onclick="viewProduct('p1')">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Premium leather smartphone case in deep navy blue, showcased on a minimalist light gray pedestal with professional studio lighting and clean reflections."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ2GCZYz3FKbotglHrHRVyNRLTtRa8j91H4Cmcq3lz6jswbvfdarFtj6-2_4U0uCdO7b3RsUNDs5w-ioordNJYfC4Emml_qL2-GleJ7wsuuOJNqGi-5rfl2ZQ8VLOjeEmuyGjhFeGcR3vzSvaZMJ7cT3cjXCcxXcw7RSAU2tBwQCQ8cmhx0CojcNJmFKr9FeUaHS7gXs3vUGzbvH1UUYm3VnTg2WUFPZRFkDFsmgRYESAnA3yxvOmE" />
+                        <span
+                            class="absolute top-3 left-3 font-label-tech text-label-tech bg-tertiary-fixed text-tertiary px-2 py-1 rounded">In
+                            Stock</span>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-headline-md text-[18px] text-on-surface dark:text-on-surface mb-1 cursor-pointer" onclick="viewProduct('p1')">Premium MagSafe Case</h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim mb-4">Durable protection with a stylish finish.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-label-tech text-headline-md text-primary dark:text-inverse-primary font-bold">₹1,499</span>
+                            <button onclick="addToCart('p1')"
+                                class="material-symbols-outlined text-primary dark:text-inverse-primary p-2 bg-surface-variant dark:bg-inverse-surface rounded-full hover:bg-primary hover:text-on-primary dark:hover:bg-primary-container transition-all"
+                                data-icon="add_shopping_cart">add_shopping_cart</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 2 (ANC Earbuds - p3) -->
+                <div
+                    class="bg-surface-container-lowest dark:bg-surface-container-high rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group border border-outline-variant dark:border-outline">
+                    <div class="h-48 overflow-hidden relative cursor-pointer" onclick="viewProduct('p3')">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="High-performance wireless noise-cancelling headphones in a sleek white finish, placed against a soft blue gradient background with elegant shadows."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC3FyzN2GGccB6YpGfPTyI8RGUct5V6pzC6ikk2qbMkSshvn7HCFVmXxNEUaaKahoG8GptcjEH958aJXPUaJ0VTh-drdOS22qpFZgX12Kri63Wq6BbW3TPUfoXuMbMsVAHy5-zUHfiJ8RovXpdrS2XZLYjFH3u0y0sOltbj5FZhvTijA1fIQapaZH-w8dHNtMTVzXEG9h-DNYB1sXd_K-6sDsnqCP7KnfnQRuMcDnSAZ-WcSGOyoteQ" />
+                        <span
+                            class="absolute top-3 left-3 font-label-tech text-label-tech bg-error-container text-on-error-container px-2 py-1 rounded">Hot
+                            Sale</span>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-headline-md text-[18px] text-on-surface dark:text-on-surface mb-1 cursor-pointer" onclick="viewProduct('p3')">Wireless Pro Buds</h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim mb-4">Crystal clear sound with long battery life.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-label-tech text-headline-md text-primary dark:text-inverse-primary font-bold">₹4,499</span>
+                            <button onclick="addToCart('p3')"
+                                class="material-symbols-outlined text-primary dark:text-inverse-primary p-2 bg-surface-variant dark:bg-inverse-surface rounded-full hover:bg-primary hover:text-on-primary dark:hover:bg-primary-container transition-all"
+                                data-icon="add_shopping_cart">add_shopping_cart</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product Card 3 (Powerbank - p13) -->
+                <div
+                    class="bg-surface-container-lowest dark:bg-surface-container-high rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow group border border-outline-variant dark:border-outline">
+                    <div class="h-48 overflow-hidden relative cursor-pointer" onclick="viewProduct('p13')">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            data-alt="Universal fast-charging power bank in a matte black metal finish, shown with its braided USB-C cable on a clean white desk, modern tech aesthetics."
+                            src="https://images.unsplash.com/photo-1609592424109-dd9892f1b17c?auto=format&fit=crop&q=80&w=400" />
+                        <span
+                            class="absolute top-3 left-3 font-label-tech text-label-tech bg-tertiary-fixed text-tertiary px-2 py-1 rounded">Best Value</span>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="font-headline-md text-[18px] text-on-surface dark:text-on-surface mb-1 cursor-pointer" onclick="viewProduct('p13')">Fast Charge Powerbank</h4>
+                        <p class="font-body-md text-body-md text-on-surface-variant dark:text-secondary-fixed-dim mb-4">10,000 mAh capacity for all-day power.</p>
+                        <div class="flex justify-between items-center">
+                            <span class="font-label-tech text-headline-md text-primary dark:text-inverse-primary font-bold">₹1,299</span>
+                            <button onclick="addToCart('p13')"
+                                class="material-symbols-outlined text-primary dark:text-inverse-primary p-2 bg-surface-variant dark:bg-inverse-surface rounded-full hover:bg-primary hover:text-on-primary dark:hover:bg-primary-container transition-all"
+                                data-icon="add_shopping_cart">add_shopping_cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Floating Action Button -->
+    <a class="fixed bottom-24 right-4 z-50 w-14 h-14 rounded-full bg-primary text-on-primary shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-all"
+        href="tel:9962110723">
+        <span class="material-symbols-outlined" data-icon="call">call</span>
+    </a>
+    <!-- BottomNavBar -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-3 pb-safe bg-surface dark:bg-inverse-surface shadow-[0_-4px_12px_rgba(0,0,0,0.04)] rounded-t-full border-t border-outline-variant dark:border-outline">
+        <a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-primary dark:text-on-primary rounded-full px-4 py-1 scale-90 transition-all duration-200"
+            href="index.html">
+            <span class="material-symbols-outlined" data-icon="home"
+                style="font-variation-settings: 'FILL' 1;">home</span>
+            <span class="font-label-tech text-label-tech">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-colors"
+            href="Our Services.html">
+            <span class="material-symbols-outlined" data-icon="build">build</span>
+            <span class="font-label-tech text-label-tech">Services</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-colors"
+            href="Mobile Accessories Store.html">
+            <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+            <span class="font-label-tech text-label-tech">Store</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-colors"
+            href="Contact Us.html">
+            <span class="material-symbols-outlined" data-icon="contact_support">contact_support</span>
+            <span class="font-label-tech text-label-tech">Contact</span>
+        </a>
+    </nav>
+    <!-- Footer -->
+    <footer
+        class="w-full px-margin-mobile py-8 mb-20 flex flex-col items-center gap-stack-md bg-surface-container-low border-t border-outline-variant">
+        <div class="flex items-center gap-2 mb-4">
+            <span class="material-symbols-outlined text-primary" data-icon="smartphone">smartphone</span>
+            <span class="font-headline-md text-headline-md font-bold text-primary">Makizhini Mobiles</span>
+        </div>
+        <div class="flex gap-6 mb-4">
+            <a class="font-label-tech text-label-tech text-secondary hover:text-primary transition-colors"
+                href="#">Terms</a>
+            <a class="font-label-tech text-label-tech text-secondary hover:text-primary transition-colors"
+                href="#">Privacy</a>
+            <a class="font-label-tech text-label-tech text-secondary hover:text-primary transition-colors"
+                href="#">Support</a>
+        </div>
+        <p class="font-body-md text-body-md text-secondary text-center">© 2024 Makizhini Mobiles. Quality Service
+            Assured.</p>
+        <div class="flex gap-4 mt-2">
+            <button
+                class="w-8 h-8 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-secondary hover:text-primary transition-all">
+                <span class="material-symbols-outlined !text-lg" data-icon="public">public</span>
+            </button>
+            <button
+                class="w-8 h-8 rounded-full bg-surface border border-outline-variant flex items-center justify-center text-secondary hover:text-primary transition-all">
+                <span class="material-symbols-outlined !text-lg" data-icon="share">share</span>
+            </button>
+        </div>
+    </footer>
+    <script src="shared.js"></script>
+    <script>
+        // Intersection Observer for scroll animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Us | Makizhini Mobiles</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@500&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@100..900&family=JetBrains+Mono:wght@100..900&display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#b1c5ff",
+                        "on-primary-fixed": "#001946",
+                        "on-primary-fixed-variant": "#244487",
+                        "on-tertiary-container": "#72d561",
+                        "primary-container": "#2c4b8e",
+                        "surface": "#f9f9ff",
+                        "on-surface-variant": "#444650",
+                        "surface-variant": "#d8e3fb",
+                        "on-secondary-fixed-variant": "#444749",
+                        "on-tertiary-fixed-variant": "#005302",
+                        "inverse-on-surface": "#ecf1ff",
+                        "surface-container-highest": "#d8e3fb",
+                        "tertiary": "#004101",
+                        "inverse-surface": "#263143",
+                        "on-primary-container": "#a5beff",
+                        "on-secondary-container": "#626567",
+                        "surface-dim": "#cfdaf2",
+                        "on-tertiary-fixed": "#002200",
+                        "secondary": "#5c5f61",
+                        "on-surface": "#111c2d",
+                        "surface-container-high": "#dee8ff",
+                        "primary": "#0e3376",
+                        "tertiary-fixed-dim": "#7add68",
+                        "tertiary-container": "#005b02",
+                        "secondary-container": "#e0e3e5",
+                        "surface-container-low": "#f0f3ff",
+                        "primary-fixed-dim": "#b1c5ff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#111c2d",
+                        "on-primary": "#ffffff",
+                        "outline": "#747782",
+                        "error": "#ba1a1a",
+                        "background": "#f9f9ff",
+                        "on-secondary": "#ffffff",
+                        "surface-bright": "#f9f9ff",
+                        "on-secondary-fixed": "#191c1e",
+                        "secondary-fixed": "#e0e3e5",
+                        "tertiary-fixed": "#95fa81",
+                        "surface-tint": "#3e5ca0",
+                        "on-error": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "stack-sm": "0.5rem",
+                        "stack-md": "1rem",
+                        "gutter": "0.75rem",
+                        "margin-mobile": "1rem",
+                        "stack-lg": "2rem"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "label-tech": ["JetBrains Mono"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }],
+                        "label-tech": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .active-nav-item {
+            font-variation-settings: 'FILL' 1;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col">
+    <!-- TopAppBar -->
+    <header
+        class="flex justify-between items-center w-full px-margin-mobile h-16 sticky top-0 z-50 bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline">
+        <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary dark:text-inverse-primary" data-icon="smartphone">smartphone</span>
+            <a href="index.html" class="font-headline-md text-headline-md font-bold text-primary dark:text-inverse-primary">Makizhini Mobiles</a>
+        </div>
+        <div class="flex items-center gap-2">
+            <button id="theme-toggle"
+                class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full"
+                data-icon="light_mode">light_mode</button>
+            <button id="search-btn"
+                class="material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full"
+                data-icon="search">search</button>
+            <button id="cart-btn"
+                class="relative material-symbols-outlined text-on-surface-variant dark:text-surface-variant p-2 hover:bg-surface-container dark:hover:bg-on-surface-variant transition-colors rounded-full">
+                shopping_cart
+                <span id="cart-badge" class="absolute top-1 right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full hidden font-bold">0</span>
+            </button>
+        </div>
+    </header>
+    <main class="flex-grow w-full max-w-7xl mx-auto px-margin-mobile py-stack-lg">
+        <!-- Hero Section / Context -->
+        <section class="mb-stack-lg animate-in fade-in duration-700">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+                <div class="lg:col-span-8 flex flex-col justify-center">
+                    <h2 class="font-headline-lg text-headline-lg text-primary mb-stack-sm">Get in Touch</h2>
+                    <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                        Have a cracked screen or need a new flagship? Our expert technicians are ready to assist you
+                        with sales, service, and technical advice.
+                    </p>
+                </div>
+                <div class="lg:col-span-4 hidden lg:flex items-center justify-end">
+                    <div class="w-24 h-24 rounded-full bg-primary-container flex items-center justify-center">
+                        <span class="material-symbols-outlined text-on-primary-container text-5xl"
+                            data-icon="contact_support">contact_support</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Main Content Bento Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+            <!-- Quick Contact Info -->
+            <div class="space-y-gutter">
+                <!-- Phone Card -->
+                <div
+                    class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-outline-variant/50 hover:border-primary transition-all group">
+                    <div class="flex items-start gap-stack-md">
+                        <div
+                            class="p-3 rounded-lg bg-surface-container-high group-hover:bg-primary-container transition-colors">
+                            <span class="material-symbols-outlined text-primary group-hover:text-on-primary-container"
+                                data-icon="call">call</span>
+                        </div>
+                        <div>
+                            <span
+                                class="font-label-tech text-label-tech text-on-surface-variant block uppercase tracking-wider mb-1">Phone
+                                Number</span>
+                            <a class="font-headline-md text-primary block" href="tel:+919962110723">9962 110 723</a>
+                            <p class="font-body-md text-on-surface-variant mt-1">Available for WhatsApp & Calls</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Email Card -->
+                <div
+                    class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-outline-variant/50 hover:border-primary transition-all group">
+                    <div class="flex items-start gap-stack-md">
+                        <div
+                            class="p-3 rounded-lg bg-surface-container-high group-hover:bg-primary-container transition-colors">
+                            <span class="material-symbols-outlined text-primary group-hover:text-on-primary-container"
+                                data-icon="mail">mail</span>
+                        </div>
+                        <div>
+                            <span
+                                class="font-label-tech text-label-tech text-on-surface-variant block uppercase tracking-wider mb-1">Email
+                                Address</span>
+                            <a class="font-body-lg text-primary font-bold block"
+                                href="mailto:makizhinimobiles@gmail.com">makizhinimobiles@gmail.com</a>
+                            <p class="font-body-md text-on-surface-variant mt-1">Professional Support Desk</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Hours Card -->
+                <div
+                    class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-outline-variant/50">
+                    <div class="flex items-start gap-stack-md">
+                        <div class="p-3 rounded-lg bg-surface-container-high">
+                            <span class="material-symbols-outlined text-primary" data-icon="schedule">schedule</span>
+                        </div>
+                        <div>
+                            <span
+                                class="font-label-tech text-label-tech text-on-surface-variant block uppercase tracking-wider mb-1">Opening
+                                Hours</span>
+                            <p class="font-body-lg text-on-surface font-semibold">Mon - Sat: 10 AM - 9 PM</p>
+                            <p class="font-body-md text-error mt-1 flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+                                Closed on Sundays
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Inquiry Form -->
+            <div
+                class="lg:col-span-1 bg-surface-container-lowest dark:bg-surface-container-high p-stack-md rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-outline-variant/50 dark:border-outline">
+                <h3 class="font-headline-md text-primary dark:text-inverse-primary mb-stack-md">Send a Message</h3>
+                <form id="contact-form" class="space-y-stack-md">
+                    <div class="space-y-1">
+                        <label class="font-label-tech text-label-tech text-on-surface-variant dark:text-secondary-fixed-dim px-1" for="name">FULL
+                            NAME</label>
+                        <input required
+                            class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-1 py-2 font-body-md transition-all dark:text-on-surface"
+                            id="name" placeholder="Enter your name" type="text" />
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-label-tech text-label-tech text-on-surface-variant dark:text-secondary-fixed-dim px-1" for="phone">PHONE
+                            NUMBER</label>
+                        <input required
+                            class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-1 py-2 font-body-md transition-all dark:text-on-surface"
+                            id="phone" placeholder="+91 XXXX XXX XXX" type="tel" />
+                    </div>
+                    <div class="space-y-1">
+                        <label class="font-label-tech text-label-tech text-on-surface-variant dark:text-secondary-fixed-dim px-1" for="message">YOUR
+                            INQUIRY</label>
+                        <textarea required
+                            class="w-full bg-transparent border-0 border-b border-outline-variant focus:ring-0 focus:border-primary px-1 py-2 font-body-md transition-all resize-none dark:text-on-surface"
+                            id="message" placeholder="How can we help you?" rows="3"></textarea>
+                    </div>
+                    <button
+                        class="w-full mt-4 bg-primary text-on-primary py-4 rounded-lg font-bold hover:bg-primary-container transition-all active:scale-[0.98] flex justify-center items-center gap-2 shadow-md"
+                        type="submit">
+                        <span>Send Message</span>
+                        <span class="material-symbols-outlined text-[20px]" data-icon="send">send</span>
+                    </button>
+                </form>
+            </div>
+            <!-- Address & Map -->
+            <div class="md:col-span-2 lg:col-span-1 space-y-gutter">
+                <div
+                    class="bg-surface-container-lowest overflow-hidden rounded-xl shadow-[0_4px_12px_rgba(0,0,0,0.04)] border border-outline-variant/50 flex flex-col h-full">
+                    <div class="p-stack-md bg-primary-container text-on-primary-container">
+                        <span class="font-label-tech text-label-tech opacity-80 block uppercase tracking-wider mb-1">Our
+                            Location</span>
+                        <p class="font-body-md leading-relaxed">
+                            No.135A, Ground Floor, Masuthi Street,<br />
+                            C.Pallavaram, Chennai - 600 043.
+                        </p>
+                    </div>
+                    <div class="flex-grow relative min-h-[250px]">
+                        <!-- Map Placeholder Image -->
+                        <div class="absolute inset-0 w-full h-full bg-surface-container"
+                            data-alt="A clean, minimalist 3D map illustration showing a street-level view of a vibrant Chennai neighborhood. The map features modern UI styling with soft blue and white tones, highlighting a specific building with a blue location pin icon labeled Makizhini Mobiles. The aesthetic is professional, clear, and follows a tech-focused design system."
+                            data-location="Chennai Pallavaram Masuthi Street"
+                            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCRQr5ZtkW5Bmn9ju4zqh5sDlmrnS6r6n6Y86rr_Kxv6e_9eEJKqhuWDo3wBoiDd8mlDJhXN2xu5uMzxy6JIRzKKL6iqz6PBXsk6DjgIjUR3l5euXode7OkNL4X4h9jgRTM4MN9_df1UEXgEQ7pSZkBFdpxPzwEaG8jlnI_Xv0F-YQdgGDUiuCKz4asHZA5hjt0D1ijkw3oG_qgNZiKg2kb_kLT85ML0tY3rDCgPA3dHkAPBi92gsrC')">
+                        </div>
+                        <div class="absolute bottom-4 right-4 flex flex-col gap-2">
+                            <a class="p-3 rounded-full bg-primary text-on-primary shadow-lg hover:scale-110 transition-transform flex items-center justify-center"
+                                href="#">
+                                <span class="material-symbols-outlined" data-icon="directions">directions</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full px-margin-mobile py-8 mb-20 flex flex-col items-center gap-stack-md bg-surface-container-low border-t border-outline-variant">
+        <div class="flex items-center gap-2 mb-2">
+            <span class="material-symbols-outlined text-primary" data-icon="smartphone">smartphone</span>
+            <span class="font-headline-md text-headline-md font-bold text-primary">Makizhini Mobiles</span>
+        </div>
+        <nav class="flex gap-stack-md">
+            <a class="font-label-tech text-label-tech text-secondary hover:text-primary transition-colors uppercase"
+                href="#">Terms</a>
+            <a class="font-label-tech text-label-tech text-secondary hover:text-primary transition-colors uppercase"
+                href="#">Privacy</a>
+            <a class="font-label-tech text-label-tech text-primary font-bold underline uppercase" href="#">Support</a>
+        </nav>
+        <p class="font-body-md text-body-md text-on-surface-variant text-center">
+            © 2024 Makizhini Mobiles. Quality Service Assured.
+        </p>
+    </footer>
+    <!-- BottomNavBar -->
+    <nav
+        class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-2 py-3 pb-safe bg-surface dark:bg-inverse-surface shadow-[0_-4px_12px_rgba(0,0,0,0.04)] rounded-t-full border-t border-outline-variant dark:border-outline">
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-all"
+            href="index.html">
+            <span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+            <span class="font-label-tech text-label-tech">Home</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-all"
+            href="Our Services.html">
+            <span class="material-symbols-outlined mb-1" data-icon="build">build</span>
+            <span class="font-label-tech text-label-tech">Services</span>
+        </a>
+        <a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-surface-variant px-4 py-1 hover:text-primary transition-all"
+            href="Mobile Accessories Store.html">
+            <span class="material-symbols-outlined mb-1" data-icon="shopping_bag">shopping_bag</span>
+            <span class="font-label-tech text-label-tech">Store</span>
+        </a>
+        <a class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container dark:bg-primary dark:text-on-primary rounded-full px-4 py-1 scale-90 transition-all duration-200"
+            href="Contact Us.html">
+            <span class="material-symbols-outlined mb-1 active-nav-item" data-icon="contact_support"
+                style="font-variation-settings: 'FILL' 1;">contact_support</span>
+            <span class="font-label-tech text-label-tech">Contact</span>
+        </a>
+    </nav>
+    <!-- Floating Action Button - WhatsApp (Contextual only for Home/Contact) -->
+    <a class="fixed bottom-24 right-6 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-xl hover:scale-110 transition-transform active:scale-95 z-40"
+        href="https://wa.me/919962110723">
+        <svg class="w-8 h-8 fill-current" viewbox="0 0 24 24">
+            <path
+                d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.771-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.522-2.961-2.638-.087-.117-.708-.941-.708-1.793 0-.852.447-1.27.606-1.441.159-.171.348-.215.463-.215.117 0 .231.001.332.006.106.005.249-.04.391.302.144.35.493 1.203.536 1.29.044.086.073.187.015.302-.058.117-.087.188-.174.288-.087.101-.183.225-.26.302-.086.086-.174.18-.075.35.1.17.442.73.948 1.18.653.58 1.203.76 1.378.846.175.086.277.073.379-.044.102-.117.434-.506.55-.681.117-.174.232-.145.391-.087s1.013.477 1.186.564c.174.087.29.13.332.203.044.073.044.419-.1.824z">
+            </path>
+        </svg>
+    </a>
+    <script src="shared.js"></script>
+    <script>
+        // Micro-interactions for form focus and submit
+        document.addEventListener('DOMContentLoaded', () => {
+            const inputs = document.querySelectorAll('input, textarea');
+            inputs.forEach(input => {
+                input.addEventListener('focus', () => {
+                    input.parentElement.classList.add('scale-[1.01]');
+                    input.parentElement.style.transition = 'transform 0.2s ease';
+                });
+                input.addEventListener('blur', () => {
+                    input.parentElement.classList.remove('scale-[1.01]');
+                });
+            });
+
+            const form = document.getElementById('contact-form');
+            if (form) {
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('name').value;
+                    showToast(`Thank you, ${name}! Your inquiry has been received.`);
+                    form.reset();
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
